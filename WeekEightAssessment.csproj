@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Prevent SDK from generating assembly attributes for this project (we manage them centrally or avoid duplicates) -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <!-- Exclude any generated files under obj folders from the project's Compile items to avoid pulling in other projects' generated AssemblyInfo files -->
+  <ItemGroup>
+    <Compile Remove="**/obj/**" />
+  </ItemGroup>
+
+</Project>
