@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="**/obj/**" />
+  </ItemGroup>
+
+  <!-- Include shared source files from sibling folders so this project can run standalone -->
+  <ItemGroup>
+    <Compile Include="..\GameClass\GameClass.cs" />
+    <Compile Include="..\GameMechanic\GameMechanics.cs" />
+    <Compile Include="..\RecursiveMethod\RecursiveMethod.cs" />
+  </ItemGroup>
+
+</Project>
